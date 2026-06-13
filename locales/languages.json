@@ -1,30 +1,34 @@
 {
+  "th": {
+    "label": "ไทย",
+    "llmInstruction": "CRITICAL OUTPUT LANGUAGE REQUIREMENT: Write ALL natural-language output in Thai (ภาษาไทย), regardless of the language of these instructions. Keep JSON keys, enum values, and identifiers exactly as specified in English. Do not respond in Chinese or English prose."
+  },
   "zh": {
     "label": "中文",
-    "llmInstruction": "请使用中文回答。"
+    "llmInstruction": "CRITICAL OUTPUT LANGUAGE REQUIREMENT: Write ALL natural-language output in Chinese (中文), regardless of the language of these instructions. Keep JSON keys, enum values, and identifiers exactly as specified in English."
   },
   "en": {
     "label": "English",
-    "llmInstruction": "Please respond in English."
+    "llmInstruction": "CRITICAL OUTPUT LANGUAGE REQUIREMENT: Write ALL natural-language output in English, regardless of the language of these instructions. Keep JSON keys, enum values, and identifiers exactly as specified."
   },
   "es": {
     "label": "Español",
-    "llmInstruction": "Por favor, responde en español."
+    "llmInstruction": "CRITICAL OUTPUT LANGUAGE REQUIREMENT: Write ALL natural-language output in Spanish (Español), regardless of the language of these instructions. Keep JSON keys, enum values, and identifiers exactly as specified in English."
   },
   "fr": {
     "label": "Français",
-    "llmInstruction": "Veuillez répondre en français."
+    "llmInstruction": "CRITICAL OUTPUT LANGUAGE REQUIREMENT: Write ALL natural-language output in French (Français), regardless of the language of these instructions. Keep JSON keys, enum values, and identifiers exactly as specified in English."
   },
   "pt": {
     "label": "Português",
-    "llmInstruction": "Por favor, responda em português."
+    "llmInstruction": "CRITICAL OUTPUT LANGUAGE REQUIREMENT: Write ALL natural-language output in Portuguese (Português), regardless of the language of these instructions. Keep JSON keys, enum values, and identifiers exactly as specified in English."
   },
   "ru": {
     "label": "Русский",
-    "llmInstruction": "Пожалуйста, отвечайте на русском языке."
+    "llmInstruction": "CRITICAL OUTPUT LANGUAGE REQUIREMENT: Write ALL natural-language output in Russian (Русский), regardless of the language of these instructions. Keep JSON keys, enum values, and identifiers exactly as specified in English."
   },
   "de": {
     "label": "Deutsch",
-    "llmInstruction": "Bitte antworten Sie auf Deutsch."
+    "llmInstruction": "CRITICAL OUTPUT LANGUAGE REQUIREMENT: Write ALL natural-language output in German (Deutsch), regardless of the language of these instructions. Keep JSON keys, enum values, and identifiers exactly as specified in English."
   }
 }
